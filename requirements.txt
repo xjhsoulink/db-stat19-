@@ -1,0 +1,12 @@
+streamlit
+duckdb
+pandas
+plotly
+pydeck
+geopandas
+shapely
+pytest
+requests
+pyreadr
+folium
+streamlit-folium
